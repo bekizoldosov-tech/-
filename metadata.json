@@ -1,0 +1,6 @@
+{
+  "name": "Кийим Дүкөнү - Clothes Store",
+  "description": "Кыргыз жана орус тилдеринде заманбап кийим сатуучу интернет-дүкөн: улуттук жана заманбап кийимдер, интерактивдүү стилист Мурас АИ жана жагымдуу интерфейс.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
